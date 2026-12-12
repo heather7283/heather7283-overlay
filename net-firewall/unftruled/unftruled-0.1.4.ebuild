@@ -13,6 +13,10 @@ LICENSE="GPL-3+"
 SLOT="0"
 KEYWORDS="~amd64"
 
+BDEPEND="
+	>=dev-lang/go-1.27.3
+"
+
 src_compile() {
 	emake DESTDIR="${D}" PREFIX=/usr
 }
